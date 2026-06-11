@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "PrayWise",
+    "slug": "praywise-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/PrayWiseLogo.png",
+    "scheme": "praywise",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/PrayWisePNG.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f8fafc"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.praywise.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/PrayWisePNG.png",
+        "backgroundColor": "#f8fafc"
+      },
+      "package": "com.praywise.mobile"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
